@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dog Lovers Survey Form</title>
+</head>
+<body>
+    <header>
+        <h1>Dog Lovers Survey Form</h1>
+        <p>We would love to hear about your experiences and preferences regarding dogs. Please fill out the form below.</p>
+    </header>
+
+    <main>
+        <form id=""survey form">
+            <p>
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required><br><br>
+            </p>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required><br><br>
+
+            <label for="age">Age:</label>
+            <input type="number" id="age" name="age" min="1" required><br><br>
+
+    <label for="favorite-breed">What is your #1 favorite dog breed?</label><br>
+        <select id="favorite-breed" name="favorite-breed" required>
+          <option value="" disabled selected>Select a dog breed</option>
+          <option value="golden-retriever">Golden Retriever</option>
+          <option value="labrador">Labrador Retriever</option>
+        </select>
+
+    <fieldset>
+        <legend>Which other breeds do you also like? (Check all that apply)</legend>
+        <label><input type="checkbox" name="other-breeds" value="husky"> Siberian Husky</label><br>
+        <label><input type="checkbox" name="other-breeds" value="dachshund"> Dachshund</label><br>
+        <label><input type="checkbox" name="other-breeds" value="shiba-inu"> Shiba Inu</label><br>
+        <label><input type="checkbox" name="other-breeds" value="border-collie"> Border Collie</label><br>
+        <label><input type="checkbox" name="other-breeds" value="pug"> Pug</label>
+    </fieldset>
+
+    <p>
+        <label for="reason">Why do you like these breeds?</label><br>
+        <textarea id="reason" rows="3" cols="35" placeholder="Friendly, playful, easy to train..."></textarea>
+      </p>
+            
+      <input type="submit" value="Submit">
+   </form>
+  </main>
+</body>
+</html>
